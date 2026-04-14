@@ -12,5 +12,8 @@
 <br/>
 
 <h2 align="center">I'm a technical artist specializing in technical animation and pipeline tools</h2>
+<h3 align="center">Most of my rigs are completely free to use! Check the ReadMe's for exceptions</h3>
+<h3 align="center">All of my tools are completely free to use!</h3>
+<br/>
 
 <h2 align="center">Portfolio: <a href="http://HarrisonFrisk.com">HarrisonFrisk.com</a> &nbsp;&nbsp;&nbsp; Contact: <a href="mailto:friskhg@gmail.com">Friskhg@gmail.com</a></h2>
